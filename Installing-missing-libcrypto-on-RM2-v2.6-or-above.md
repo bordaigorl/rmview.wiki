@@ -34,7 +34,7 @@ Then try connecting again with rmview.
 
 - Download the [library here](https://github.com/bordaigorl/rmview/releases/download/v2.1/libcrypto.so.1.0.2)
 - Connect to the tablet via winSCP
-- Navigate to `usr` and then `bin`
+- Navigate to `usr` and then `lib`
 - copy the `libcrypto.so.1.0.2` there
 - on winSCP select the `libcrypto.so.1.0.2` file you just uploaded and click on change properties. Make sure the X permissions are all checked
 - close winSCP and reboot the tablet for good measure
