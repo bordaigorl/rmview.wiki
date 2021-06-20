@@ -30,14 +30,14 @@ The third makes the library executable.
 Disconnect, then reboot the tablet for good measure.
 Then try connecting again with rmview.
 
-### Using winSCP
+### Using WinSCP
 
 - Download the [library here](https://github.com/bordaigorl/rmview/releases/download/v2.1/libcrypto.so.1.0.2)
-- Connect to the tablet via winSCP
+- Connect to the tablet via [WinSCP](https://winscp.net/eng/index.php)
 - Navigate to `usr` and then `lib`
 - copy the `libcrypto.so.1.0.2` there
-- on winSCP select the `libcrypto.so.1.0.2` file you just uploaded and click on change properties. Make sure the X permissions are all checked
-- close winSCP and reboot the tablet for good measure
+- on WinSCP select the `libcrypto.so.1.0.2` file you just uploaded and click on change properties. Make sure the `X` permissions are all checked
+- close WinSCP and reboot the tablet for good measure
 - reconnect with rmview
 
 
